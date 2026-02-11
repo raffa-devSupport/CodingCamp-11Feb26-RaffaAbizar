@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Company Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>MyCompany</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#profile">Our Profile</a></li>
+            <li><a href="#message">Message Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section id="home">
+        <h1 id="welcome">Hi There!</h1>
+        <div class="banner">
+            Photo Banner
+        </div>
+    </section>
+
+    <!-- Our Profile -->
+    <section id="profile">
+        <h2>About The Company</h2>
+        <p>
+            We are a technology company focused on innovation and digital solutions.
+        </p>
+
+        <h3>Vision</h3>
+        <p>To become a leading digital company.</p>
+
+        <h3>Mission</h3>
+        <ul>
+            <li>Provide quality service</li>
+            <li>Innovate continuously</li>
+            <li>Build strong partnerships</li>
+        </ul>
+    </section>
+
+    <!-- Message Us -->
+    <section id="message">
+        <h2>Message Us</h2>
+
+        <form id="messageForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <input type="text" id="phone" placeholder="Phone Number">
+            <textarea id="messageText" placeholder="Your Message"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+
+        <div id="result"></div>
+    </section>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
